@@ -1,0 +1,15 @@
+# No-Battle-Ground-Clean-TM-Background-Mixed-ROM-Patch — contributor and assistant instructions
+
+Read README.md and existing patch credits before editing. This is a separate mixed Pokémon Black visual patch, not ROM Patch Manager itself. Preserve original creator attribution and permissions; record supported ROM revisions, patch provenance, checksums and verified compatibility in `docs/research/` when available. Do not redistribute complete ROMs, extracted game content or patched games.
+
+Work in a separate branch for changes; owner approves merges and release decisions. Verify current repository state before work. Keep changes scoped to this project.
+
+## Owner workstation and research continuity
+
+- On the owner's CachyOS workstation, the permanent development HDD is mounted at `/mnt/development`. Canonical active repositories belong under `Projects/`; project assets under `Workspace/`; private ROMs, client dumps and tools under `Resources/`; historical outputs under `Archives/`; unsorted inputs under `00-Inbox/`. Existing compatibility links may point there. These are owner-local conventions, not installation requirements; discover actual paths on other systems. Verify the intended drive is mounted before writing, and do not write into its unmounted mountpoint.
+- Use `~/Development-Scratch/` on the owner's NVMe for fast disposable builds, tests and temporary asset editing. Record the canonical checkout, branch, revision and any local changes before starting. Never overwrite another checkout, discard uncommitted changes, or create conflicting permanent copies. Return valuable results to the canonical project and clean only verified disposable build products; do not delete unsorted or unidentified files.
+- At the start of a task, read the current project handoff, relevant research and existing agent instructions. Compare recovered research against the current branch by content, not filenames alone. Put genuinely new, publishable research, source references, decisions, limitations, and QA findings in the corresponding repository's documentation, with status (idea, experimental, approved, verified or superseded). Do not overwrite newer decisions with archived notes. Preserve conflicting or private material locally for review.
+- Do not commit raw ROMs, client dumps, personal data, credentials, signing keys, private collaborator assets, generated caches or large temporary builds. Review research and permissions before publication. No unapproved implementation, version bumps, release changes, deployment or merge. Follow the repository's existing branch and testing rules.
+- End substantive work with a concise handoff: changes, tests, known limitations, source references, pending decisions and locations of preserved artifacts. Keep ChatGPT, Codex and Claude aligned through the same repository documentation rather than relying on a chat session.
+
+Owner ROM preservation rule: never delete or deduplicate any of the owner's ROM files or ROM archives, including exact duplicates, all languages, editions, revisions, clean, modified and experimental ROMs. Do not include ROM collections in automated cleanup. Keep them private.
