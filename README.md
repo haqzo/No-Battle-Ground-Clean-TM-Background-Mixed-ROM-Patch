@@ -1,3 +1,5 @@
+> **Development branch — not a stable release.** [Development archive and test records](docs/research/2026-12-20-development-archive.md) · [Published main branch](https://github.com/haqzo/No-Battle-Ground-Clean-TM-Background-Mixed-ROM-Patch/tree/main)
+
 # Pokémon Black — Mixed ROM Patch
 
 A combination of visual modifications for Pokémon Black, bringing together two community-made patches into one convenient ROM patch for PokeMMO.
